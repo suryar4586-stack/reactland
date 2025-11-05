@@ -1,0 +1,41 @@
+.landing {
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.landing-overlay {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.landing h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.landing p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.landing button {
+  background: yellowgreen;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.landing button:hover {
+  background: yellowgreen;
+}
